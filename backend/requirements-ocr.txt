@@ -1,0 +1,5 @@
+rapidocr-onnxruntime
+paddleocr
+paddlepaddle
+opencv-python
+pillow

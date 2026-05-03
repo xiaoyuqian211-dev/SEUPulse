@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <rect width="640" height="420" fill="#eaf2ff"/>
+  <rect x="120" y="70" width="400" height="270" rx="10" fill="#385f8d"/>
+  <rect x="170" y="120" width="70" height="70" fill="#dbeafe"/>
+  <rect x="285" y="120" width="70" height="70" fill="#dbeafe"/>
+  <rect x="400" y="120" width="70" height="70" fill="#dbeafe"/>
+  <rect x="285" y="235" width="70" height="105" fill="#17212f"/>
+  <text x="320" y="380" text-anchor="middle" font-size="30" font-family="Arial, Microsoft YaHei" fill="#17212f">宿舍报修 水电服务</text>
+</svg>

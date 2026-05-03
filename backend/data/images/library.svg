@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <rect width="640" height="420" fill="#edf7ed"/>
+  <rect x="100" y="90" width="440" height="230" rx="12" fill="#166534"/>
+  <rect x="135" y="125" width="90" height="160" fill="#f9fafb"/>
+  <rect x="275" y="125" width="90" height="160" fill="#f9fafb"/>
+  <rect x="415" y="125" width="90" height="160" fill="#f9fafb"/>
+  <text x="320" y="370" text-anchor="middle" font-size="30" font-family="Arial, Microsoft YaHei" fill="#14532d">图书馆 座位预约</text>
+</svg>

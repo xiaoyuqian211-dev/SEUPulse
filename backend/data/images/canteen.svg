@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <rect width="640" height="420" fill="#fff5e6"/>
+  <rect x="70" y="70" width="500" height="90" rx="12" fill="#c2410c"/>
+  <text x="320" y="125" text-anchor="middle" font-size="38" font-family="Arial, Microsoft YaHei" fill="#fff">梅园食堂 排队窗口</text>
+  <circle cx="160" cy="260" r="38" fill="#0f766e"/>
+  <circle cx="260" cy="260" r="38" fill="#0f766e"/>
+  <circle cx="360" cy="260" r="38" fill="#0f766e"/>
+  <circle cx="460" cy="260" r="38" fill="#0f766e"/>
+  <text x="320" y="355" text-anchor="middle" font-size="28" font-family="Arial, Microsoft YaHei" fill="#7c2d12">午餐高峰</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <rect width="640" height="420" fill="#fde68a"/>
+  <circle cx="505" cy="95" r="54" fill="#f97316"/>
+  <rect x="90" y="185" width="130" height="135" fill="#7f1d1d"/>
+  <rect x="255" y="135" width="130" height="185" fill="#92400e"/>
+  <rect x="420" y="170" width="130" height="150" fill="#7f1d1d"/>
+  <path d="M0 320 C120 280 210 350 330 310 C450 270 530 335 640 300 L640 420 L0 420 Z" fill="#15803d"/>
+  <text x="320" y="380" text-anchor="middle" font-size="30" font-family="Arial, Microsoft YaHei" fill="#17212f">东南大学 校园风景</text>
+</svg>

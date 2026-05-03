@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <rect width="640" height="420" fill="#f1f5f9"/>
+  <rect x="105" y="65" width="430" height="280" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="4"/>
+  <rect x="135" y="105" width="370" height="38" fill="#b3272d"/>
+  <rect x="135" y="170" width="300" height="18" fill="#64748b"/>
+  <rect x="135" y="215" width="340" height="18" fill="#64748b"/>
+  <rect x="135" y="260" width="260" height="18" fill="#64748b"/>
+  <text x="320" y="383" text-anchor="middle" font-size="30" font-family="Arial, Microsoft YaHei" fill="#17212f">教务通知 选课考试</text>
+</svg>

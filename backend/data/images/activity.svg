@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <rect width="640" height="420" fill="#fff1f2"/>
+  <circle cx="190" cy="185" r="75" fill="#b3272d"/>
+  <circle cx="330" cy="185" r="75" fill="#0f766e"/>
+  <circle cx="470" cy="185" r="75" fill="#f59e0b"/>
+  <text x="320" y="335" text-anchor="middle" font-size="34" font-family="Arial, Microsoft YaHei" fill="#17212f">校园活动 报名中</text>
+</svg>

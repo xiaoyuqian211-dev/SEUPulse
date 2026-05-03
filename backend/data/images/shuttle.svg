@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <rect width="640" height="420" fill="#ecfeff"/>
+  <rect x="120" y="150" width="400" height="130" rx="22" fill="#0e7490"/>
+  <rect x="165" y="180" width="80" height="45" fill="#cffafe"/>
+  <rect x="285" y="180" width="80" height="45" fill="#cffafe"/>
+  <rect x="405" y="180" width="80" height="45" fill="#cffafe"/>
+  <circle cx="210" cy="295" r="28" fill="#17212f"/>
+  <circle cx="430" cy="295" r="28" fill="#17212f"/>
+  <text x="320" y="95" text-anchor="middle" font-size="32" font-family="Arial, Microsoft YaHei" fill="#155e75">校车时刻表</text>
+</svg>

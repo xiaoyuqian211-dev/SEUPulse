@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+backend/.venv/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Local database
+*.db
+*.sqlite
+*.sqlite3
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+backend/app.db
+backend/database.db
+backend/seu_hotsearch.db
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.vite/
+frontend/.vite/
+
+# Logs
+*.log
+logs/
+backend/logs/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# OCR / model caches
+.paddleocr/
+.paddlex/
+.paddle/
+*.onnx
+*.pdmodel
+*.pdiparams
+*.pdparams
+
+# Temporary generated files
+backend/data/tmp/
+backend/data/cache/
+backend/data/exports/
+
+# Python packaging
+build/
+*.egg-info/
